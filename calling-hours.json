@@ -1,0 +1,1242 @@
+{
+  "source": "https://cantelle.app/calling-hours-by-state",
+  "license": "CC BY 4.0",
+  "readOn": "2026-12-24",
+  "national": {
+    "hours": [
+      8,
+      21
+    ],
+    "laws": [
+      {
+        "by": "FCC",
+        "name": "47 CFR 64.1200(c)(1)",
+        "url": "https://www.ecfr.gov/current/title-47/section-64.1200#p-64.1200(c)(1)",
+        "customers": "left out"
+      },
+      {
+        "by": "FTC",
+        "name": "16 CFR 310.4(c)",
+        "url": "https://www.ecfr.gov/current/title-16/section-310.4#p-310.4(c)",
+        "customers": "included"
+      }
+    ]
+  },
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": null,
+      "legalHolidays": false,
+      "callsPer24Hours": null,
+      "ownCustomers": "included",
+      "note": null,
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": "Ala. Admin. Code r. 770-X-5-.17",
+      "url": "https://admincode.legislature.state.al.us/api/rule/770-X-5-.17"
+    },
+    "AK": {
+      "name": "Alaska",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": "Adak and the western Aleutian Islands are one hour behind the rest of the state.",
+      "timeZones": [
+        "America/Anchorage"
+      ],
+      "law": null,
+      "url": null
+    },
+    "AZ": {
+      "name": "Arizona",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": "In summer, the Navajo Nation is one hour ahead of the rest of the state.",
+      "timeZones": [
+        "America/Phoenix"
+      ],
+      "law": null,
+      "url": null
+    },
+    "AR": {
+      "name": "Arkansas",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": null,
+      "url": null
+    },
+    "CA": {
+      "name": "California",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": "A machine that dials and plays a message may call only from 9 AM to 9 PM. This does not cover your own customers, or people who asked for the call.",
+      "timeZones": [
+        "America/Los_Angeles"
+      ],
+      "law": null,
+      "url": null
+    },
+    "CO": {
+      "name": "Colorado",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Denver"
+      ],
+      "law": null,
+      "url": null
+    },
+    "CT": {
+      "name": "Connecticut",
+      "mondayToFriday": [
+        9,
+        20
+      ],
+      "saturday": [
+        9,
+        20
+      ],
+      "sunday": [
+        9,
+        20
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": "Unless the person is your customer or asked for the call, they must agree in writing before any sales call.",
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": "Conn. Gen. Stat. 42-288a(c)",
+      "url": "https://www.cga.ct.gov/current/pub/chap_743m.htm"
+    },
+    "DE": {
+      "name": "Delaware",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "DC": {
+      "name": "District of Columbia",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "FL": {
+      "name": "Florida",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": [
+        8,
+        20
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": 3,
+      "ownCustomers": "included",
+      "note": null,
+      "timeZones": [
+        "America/New_York",
+        "America/Chicago"
+      ],
+      "law": "Fla. Stat. 501.616(6)",
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.616.html"
+    },
+    "GA": {
+      "name": "Georgia",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "HI": {
+      "name": "Hawaii",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "Pacific/Honolulu"
+      ],
+      "law": null,
+      "url": null
+    },
+    "ID": {
+      "name": "Idaho",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Denver",
+        "America/Los_Angeles"
+      ],
+      "law": null,
+      "url": null
+    },
+    "IL": {
+      "name": "Illinois",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": null,
+      "url": null
+    },
+    "IN": {
+      "name": "Indiana",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York",
+        "America/Chicago"
+      ],
+      "law": null,
+      "url": null
+    },
+    "IA": {
+      "name": "Iowa",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": null,
+      "url": null
+    },
+    "KS": {
+      "name": "Kansas",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Chicago",
+        "America/Denver"
+      ],
+      "law": null,
+      "url": null
+    },
+    "KY": {
+      "name": "Kentucky",
+      "mondayToFriday": [
+        10,
+        21
+      ],
+      "saturday": [
+        10,
+        21
+      ],
+      "sunday": [
+        10,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/New_York",
+        "America/Chicago"
+      ],
+      "law": "KRS 367.46955(16)",
+      "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=48885"
+    },
+    "LA": {
+      "name": "Louisiana",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": null,
+      "legalHolidays": false,
+      "callsPer24Hours": null,
+      "ownCustomers": "included",
+      "note": "Its hours also cover calls about a bill, and check-up reminders from dentists, optometrists, chiropractors and vets. During a state of emergency, all sales calls stop, even to your customers. The Public Service Commission then allows them again, only to your customers and people who asked for the call.",
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": "La. PSC General Order R-35852 (implements La. R.S. 45:844.11 et seq.)",
+      "url": "https://lpsc.louisiana.gov/docs/DNC/General-Order-3-10-2021-R-35852.pdf"
+    },
+    "ME": {
+      "name": "Maine",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "MD": {
+      "name": "Maryland",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": [
+        8,
+        20
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": 3,
+      "ownCustomers": "included",
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": "Md. Code, Com. Law 14-4502(c)",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4502&enactments=false"
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": [
+        8,
+        20
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": "M.G.L. c. 159C s. 3",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter159C/Section3"
+    },
+    "MI": {
+      "name": "Michigan",
+      "mondayToFriday": [
+        9,
+        21
+      ],
+      "saturday": [
+        9,
+        21
+      ],
+      "sunday": [
+        9,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "not clear",
+      "note": "These hours come from a law on calls made to harass people. Keep them for every sales call, to be safe.",
+      "timeZones": [
+        "America/New_York",
+        "America/Chicago"
+      ],
+      "law": "MCL 750.540e(1)(f)",
+      "url": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-750-540e"
+    },
+    "MN": {
+      "name": "Minnesota",
+      "mondayToFriday": [
+        9,
+        21
+      ],
+      "saturday": [
+        9,
+        21
+      ],
+      "sunday": [
+        9,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": "Minn. Stat. 325E.30",
+      "url": "https://www.revisor.mn.gov/statutes/cite/325E.30"
+    },
+    "MS": {
+      "name": "Mississippi",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": null,
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "included",
+      "note": null,
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": "Miss. Code 77-3-723(1) (as amended by HB 1350, 2024)",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1300-1399/HB1350SG.htm"
+    },
+    "MO": {
+      "name": "Missouri",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": null,
+      "url": null
+    },
+    "MT": {
+      "name": "Montana",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Denver"
+      ],
+      "law": null,
+      "url": null
+    },
+    "NE": {
+      "name": "Nebraska",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Chicago",
+        "America/Denver"
+      ],
+      "law": null,
+      "url": null
+    },
+    "NV": {
+      "name": "Nevada",
+      "mondayToFriday": [
+        9,
+        20
+      ],
+      "saturday": [
+        9,
+        20
+      ],
+      "sunday": [
+        9,
+        20
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "included",
+      "note": "West Wendover is on Mountain Time, one hour ahead of the rest of the state.",
+      "timeZones": [
+        "America/Los_Angeles"
+      ],
+      "law": "NRS 598.0918(3)",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-598.html"
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "NM": {
+      "name": "New Mexico",
+      "mondayToFriday": [
+        9,
+        21
+      ],
+      "saturday": [
+        9,
+        21
+      ],
+      "sunday": [
+        9,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/Denver"
+      ],
+      "law": "NMSA 57-12-22(B)(5)",
+      "url": "https://www.nmlegis.gov/Sessions/03%20Regular/FinalVersions/senate/SB0573FSS.html"
+    },
+    "NY": {
+      "name": "New York",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": "No sales call may go to an area under a declared state of emergency, except to your own customers and people who asked for the call.",
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "NC": {
+      "name": "North Carolina",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "ND": {
+      "name": "North Dakota",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Chicago",
+        "America/Denver"
+      ],
+      "law": null,
+      "url": null
+    },
+    "OH": {
+      "name": "Ohio",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": [
+        8,
+        20
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": 3,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": "15 O.S. 775C.4(A) (HB 3168 of 2022)",
+      "url": "https://oklegislature.gov/cf_pdf/2021-22%20ENR/hB/HB3168%20ENR.PDF"
+    },
+    "OR": {
+      "name": "Oregon",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": [
+        8,
+        20
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": 3,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/Los_Angeles",
+        "America/Denver"
+      ],
+      "law": "ORS 646.563(1)(b)",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646.html"
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "mondayToFriday": [
+        9,
+        19
+      ],
+      "saturday": [
+        9,
+        19
+      ],
+      "sunday": null,
+      "legalHolidays": false,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": "73 P.S. 2245(a)(1) and (10), as amended by Act 47 of 2026",
+      "url": "https://www.palegis.us/legislation/bills/text/HTM/2025/0/SB0992/PN1649"
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "mondayToFriday": [
+        9,
+        18
+      ],
+      "saturday": [
+        10,
+        17
+      ],
+      "sunday": null,
+      "legalHolidays": false,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": "R.I. Gen. Laws 5-61-3.6 and 5-61-2(2)",
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-61/5-61-2.htm"
+    },
+    "SC": {
+      "name": "South Carolina",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "SD": {
+      "name": "South Dakota",
+      "mondayToFriday": [
+        9,
+        21
+      ],
+      "saturday": [
+        9,
+        21
+      ],
+      "sunday": null,
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/Chicago",
+        "America/Denver"
+      ],
+      "law": "SDCL 37-30A-3(2)",
+      "url": "https://sdlegislature.gov/api/Statutes/37-30A-3.html?all=true"
+    },
+    "TN": {
+      "name": "Tennessee",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Chicago",
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "TX": {
+      "name": "Texas",
+      "mondayToFriday": [
+        9,
+        21
+      ],
+      "saturday": [
+        9,
+        21
+      ],
+      "sunday": [
+        12,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/Chicago",
+        "America/Denver"
+      ],
+      "law": "Tex. Bus. & Com. Code 301.051(b)(2)",
+      "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.301.htm"
+    },
+    "UT": {
+      "name": "Utah",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": null,
+      "legalHolidays": false,
+      "callsPer24Hours": null,
+      "ownCustomers": "included",
+      "note": null,
+      "timeZones": [
+        "America/Denver"
+      ],
+      "law": "Utah Code 13-25a-103(3)",
+      "url": "https://le.utah.gov/xcode/Title13/Chapter25A/C13-25a-S103_2022050420220504.pdf"
+    },
+    "VT": {
+      "name": "Vermont",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "VA": {
+      "name": "Virginia",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "WA": {
+      "name": "Washington",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": [
+        8,
+        20
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "partly",
+      "note": null,
+      "timeZones": [
+        "America/Los_Angeles"
+      ],
+      "law": "RCW 80.36.390(8); RCW 19.158.040(2)",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=80.36.390"
+    },
+    "WV": {
+      "name": "West Virginia",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/New_York"
+      ],
+      "law": null,
+      "url": null
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "mondayToFriday": [
+        8,
+        21
+      ],
+      "saturday": [
+        8,
+        21
+      ],
+      "sunday": [
+        8,
+        21
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": null,
+      "note": null,
+      "timeZones": [
+        "America/Chicago"
+      ],
+      "law": null,
+      "url": null
+    },
+    "WY": {
+      "name": "Wyoming",
+      "mondayToFriday": [
+        8,
+        20
+      ],
+      "saturday": [
+        8,
+        20
+      ],
+      "sunday": [
+        8,
+        20
+      ],
+      "legalHolidays": true,
+      "callsPer24Hours": null,
+      "ownCustomers": "left out",
+      "note": null,
+      "timeZones": [
+        "America/Denver"
+      ],
+      "law": "Wyo. Stat. 40-12-302(d)",
+      "url": "https://wyoleg.gov/statutes/compress/title40.pdf"
+    }
+  }
+}
